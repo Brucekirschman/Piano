@@ -2,6 +2,7 @@ const CACHE_NAME = 'grand-piano-v5.6';
 const ASSETS = [
   './',
   './piano-v5.6.html'
+  './piano-v5.8.html'
 ];
 
 self.addEventListener('install', (event) => {
