@@ -3,6 +3,7 @@ const ASSETS = [
   './',
   './piano-v5.6.html'
   './piano-v5.8.html'
+  './piano-v6.html'
 ];
 
 self.addEventListener('install', (event) => {
