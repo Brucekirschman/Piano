@@ -174,11 +174,13 @@ function exportMidi(){
   var url=URL.createObjectURL(blob);
   var a=document.createElement('a');
   a.href=url;
-  a.download='grand-piano-loop.mid';
+    var tag=(CONFIG.instrument||'piano').toLowerCase().replace(/[^a-z0-9]+/g,'-');
+  var stamp=new Date().toISOString().slice(11,19).replace(/:/g,'');
+  a.download='piano-v6-'+tag+'-'+stamp+'.mid';
   document.body.appendChild(a);
   a.click();
   setTimeout(function(){document.body.removeChild(a);URL.revokeObjectURL(url)},1500);
-  toast('Exported GM grand-piano-loop.mid');
+  toast('Exported GM '+a.download);
 }
 
 function parseMidiBuffer(buf){
