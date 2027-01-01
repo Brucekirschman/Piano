@@ -1,10 +1,15 @@
-const CACHE_NAME = 'Piano';
+// Fixed copy of sw.js for github.com/Brucekirschman/Piano (main).
+// Changes vs. the file on GitHub:
+// 1. Added the missing comma after './piano-v6.2.html'.
+// 2. Cache name changed from the fixed 'Piano' to a versioned name 'Piano-v6.3-1'.
+// 3. Keeps the original fetch pattern: cache first, then a network refresh in the background.
+const CACHE_NAME = 'Piano-v6.3-1';
 const ASSETS = [
   './',
   './piano-v5.6.html',
   './piano-v5.8.html',
   './piano-v6.html',
-  './piano-v6.2.html'
+  './piano-v6.2.html',
   './piano-v6.3.html'
 ];
 
